@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.local
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE and system files
+.DS_Store
+.python-version
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output directories
+outputs/
+*.jpg
+*.png
+*.jpeg
+
+# Test files
+test_*.py
+
+# Package manager
+uv.lock
